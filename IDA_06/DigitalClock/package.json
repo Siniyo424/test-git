@@ -18,6 +18,6 @@
       "appId": "jp.test.app1",
       "mac": {
         "target": "dmg"
-      }
+    }
   }
 }
